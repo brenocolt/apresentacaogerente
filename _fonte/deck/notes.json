@@ -1,0 +1,167 @@
+[
+ {
+  "id": "abertura",
+  "title": "Abertura",
+  "sec": 25,
+  "sect": "",
+  "notes": [
+   "Boa tarde. Eu sou o Breno Colt e venho apresentar a minha proposta para a Gerência de Inovação em 2027.1.\n(Tom neutro. Deixe o slide ser sem graça. Espere dois segundos.)",
+   "A agenda é: diagnóstico, propostas, implantação e indicadores.\n(Leia devagar, como quem lê um slide qualquer. Depois avance e fique em silêncio.)",
+   "(Espere a agenda cair e os dardos chegarem, um a um. Deixe o último bater.)\nEsse slide parecia organizado, mas é um bom retrato da Inovação hoje: por fora tem estrutura, por dentro as decisões são tomadas no feeling. Muito esforço, nenhum acerto na meta. É isso que eu quero mudar."
+  ]
+ },
+ {
+  "id": "diagnostico",
+  "title": "Diagnóstico",
+  "sec": 40,
+  "sect": "1.1 Situação atual",
+  "notes": [
+   "O diagnóstico tem três dimensões. Na estratégica, não há metas construídas com a equipe: cada demanda depende do que cada consultor acha interessante, e ninguém sabe se ela contribui para algum resultado da empresa.",
+   "Na processual, CIT e CIEP conduzem demandas sem etapas, prazos nem responsável. A construção de escopo é lenta porque o processo é montado enquanto o escopo é construído.\n(Aponte os pontos que param no meio do caminho.)",
+   "E na de pessoas: quem entra aprende sozinho, não há distinção entre quem chegou e quem domina a área, atraso e entrega não são tratados, e nada mede o engajamento."
+  ]
+ },
+ {
+  "id": "estrutura",
+  "title": "Estrutura da proposta",
+  "sec": 20,
+  "sect": "1.3 Estrutura da proposta",
+  "notes": [
+   "A proposta tem uma base: o PMBOK 8 adaptado, para que toda demanda de CIEP e de CIT siga o mesmo ciclo.",
+   "Sobre ela, quatro pilares: Estruturação, Pessoas e Cultura, Alinhamento Estratégico e Expansão.",
+   "E, amarrando tudo, gestão da mudança, plano de implantação e indicadores. O detalhe de cada parte está no Caderno de Aprofundamento, um arquivo por seção."
+  ]
+ },
+ {
+  "id": "pmbok",
+  "title": "Base metodológica: PMBOK 8",
+  "sec": 45,
+  "sect": "2.1 Base metodológica",
+  "notes": [
+   "O ciclo de inovação da Produtiva continua o mesmo: idealização, planejamento, construção, implementação e acompanhamento.",
+   "O que muda é que cada etapa corresponde a uma área de foco do PMBOK 8: a idealização é a iniciação, a construção é a execução, a implementação é o encerramento e o acompanhamento é o monitoramento.",
+   "Escolhi o PMBOK 8 porque ele desloca o foco da entrega para o valor, que é a lacuna central do diagnóstico. E ele não vira burocracia: os 40 processos são referência, não receita.",
+   "Na prática, toda demanda nasce com linha de base, o retrato do problema antes da entrega. Depois, medimos do mesmo jeito e comparamos com a meta: meta atingida, melhoria abaixo da meta ou sem melhoria."
+  ]
+ },
+ {
+  "id": "porte",
+  "title": "Porte, abordagem e registros",
+  "sec": 35,
+  "sect": "2.1 Porte, abordagem e registros",
+  "notes": [
+   "O porte define o prazo até o repasse: pequena, três semanas; média, seis; grande, de dez a doze.",
+   "A abordagem vem da área. Só CIEP é preditiva, com etapas fixas. Só CIT é adaptativa, em rodadas de duas semanas testadas pelo validador. As duas juntas são híbridas, com um marco de integração antes da validação.",
+   "E os registros são mínimos: um termo de abertura de uma página, sem o qual a demanda não começa, e um status de quatro linhas atualizado até a RN."
+  ]
+ },
+ {
+  "id": "estruturacao",
+  "title": "Pilar Estruturação",
+  "sec": 55,
+  "sect": "2.2 Pilar Estruturação",
+  "notes": [
+   "A Estruturação dá método aos dois processos produtivos da Inovação. Em CIEP, o escopo é construído de forma preditiva: etapas fixas com peso no prazo, do diagnóstico ao repasse, e o acompanhamento nos dois primeiros projetos.",
+   "Em CIT, a ferramenta é construída de forma adaptativa. Na primeira semana, o líder alinha com o validador o problema e a lista de funcionalidades e confere dados e acessos. Depois vêm rodadas de duas semanas, cada uma fechando com uma versão que o validador testa em um caso real.\n(Aponte o laço tracejado.) E só está pronto o que roda com dados reais, avisa falhas no Slack e está em contas da Produtiva.",
+   "A medição também é dos dois lados. No escopo, a aderência: abaixo de 70% por duas batalhas, o motivo decide entre reformular, treinar ou levar ao Comercial. Na ferramenta, horas economizadas contra a linha de base e uso todo mês; na retrospectiva, ela é mantida, melhorada ou desativada depois de três meses sem uso.",
+   "E nada chega sem repasse: o escopo, em três treinamentos, para Comercial, gerentes e consultores; a ferramenta, em 30 minutos com quem vai usar, já com dono, manual e critério de desativação. Preparo abaixo de 3,5 gera sessão extra."
+  ]
+ },
+ {
+  "id": "pessoas",
+  "title": "Pilar Pessoas e Cultura",
+  "sec": 40,
+  "sect": "2.3 Pilar Pessoas e Cultura",
+  "notes": [
+   "Em pessoas, os consultores são agrupados em Júnior, Pleno e Sênior por uma rubrica de seis critérios, sem mexer na avaliação de desempenho. A rubrica é pública; a pontuação e o nível são privados.",
+   "Todo novo consultor faz uma trilha de quatro semanas com um mentor Pleno ou Sênior. Em 30 e 60 dias, medimos se ele sabe o que fazer e se sente seguro. A meta é média 4.",
+   "A cultura muda com propósito visível, reconhecimento no Slack e na RN, e uma retrospectiva sem culpados no fim de cada batalha, com um pulso anônimo antes."
+  ]
+ },
+ {
+  "id": "audio",
+  "title": "Registro por áudio no Monday",
+  "sec": 40,
+  "sect": "2.4 Alinhamento Estratégico",
+  "notes": [
+   "Hoje nenhum dado de oferta, venda ou perda é registrado. Por isso, logo depois da conversa com o cliente, o SDR ou o closer conta em uma única fala como ela foi.",
+   "Um assistente de IA preenche os seis campos no Monday: escopos ofertados, resultado por escopo, motivo da perda, demanda não atendida, formato e cidade. A pessoa só confere e envia. Esse é um dos três MVPs que eu já construí.",
+   "Simplificar o registro é o que sustenta a meta de 90% dos negócios completos a partir de fevereiro."
+  ]
+ },
+ {
+  "id": "funil",
+  "title": "Repasse do Comercial e Funil",
+  "sec": 40,
+  "sect": "2.4 Alinhamento Estratégico",
+  "notes": [
+   "Com esses dados, no início de cada batalha, o Comercial, os Sêniores de CIEP e o CS pontuam os escopos candidatos em impacto comercial, evidência, ligação com a batalha e esforço. Entra quem soma 8 de 12. O Comercial influencia, e a Inovação decide.",
+   "Toda ideia entra no Funil de Inovação e responde a três perguntas: está ligada a um objetivo? tem evidência? há gente e prazo na matriz? Com três sins, vira demanda. As outras têm destino: Operações, banco de ideias, volta a quem propôs, ou a demanda exploratória que cada batalha reserva.",
+   "E nenhuma ideia fica mais de sete dias sem decisão."
+  ]
+ },
+ {
+  "id": "okr",
+  "title": "Exemplo de OKR da Batalha 1",
+  "sec": 40,
+  "sect": "2.4.3 Metas da batalha",
+  "notes": [
+   "As metas da Inovação são construídas com a equipe, em uma oficina no início da batalha. Trago um exemplo para a Batalha 1 como ponto de partida.",
+   "Três resultados-chave. Até 31 de janeiro, todos os escopos e ferramentas documentados. Aderência medida em pelo menos 90% dos projetos encerrados em fevereiro e março. E, até 31 de março, dois escopos aprovados para o portfólio online, cada um com uma automação validada.",
+   "O terceiro conversa com o mercado: segundo o Sebrae e a FGV, 46% dos pequenos negócios já usam IA, contra 63% das médias e grandes. Esse exemplo vai ser debatido e detalhado com os consultores na oficina."
+  ]
+ },
+ {
+  "id": "capacidade",
+  "title": "Capacidade e matriz de decisão",
+  "sec": 35,
+  "sect": "2.4.5 Papéis e capacidade",
+  "notes": [
+   "Como não medimos horas, a carga é medida em pontos: liderar vale 2, 3 ou 4, conforme o porte; participar vale 1, 2 ou 3; mentorar ou manter uma ferramenta vale 1. O limite é de 5 pontos por consultor.",
+   "Antes de abrir uma demanda, a matriz mostra quem tem espaço. Sem pontos livres, a demanda espera.",
+   "E, para o Gerente de Inovação não virar gargalo, as decisões são distribuídas: termos pequenos, um Sênior aprova em três dias úteis; médios e grandes, eu, em cinco; mudanças, quem aprovou o termo."
+  ]
+ },
+ {
+  "id": "expansao",
+  "title": "Pilar Expansão",
+  "sec": 50,
+  "sect": "2.5 Pilar Expansão",
+  "notes": [
+   "Na expansão, um squad de CS e CIT constrói as ferramentas do CS estratégico, cada uma com sua medida. Um exemplo: uma análise de duas horas, feita oito vezes por mês, reduzida a vinte minutos, economiza cerca de treze horas por mês.",
+   "E a consultoria online: transformar a entrega a distância, hoje improvisada, em um modelo padronizado no Hangar Academy, para vender projetos 100% online a clientes de fora de Natal. Muda a forma de executar, não o conteúdo do escopo.",
+   "Cada escopo passa por uma ficha de oito critérios: com 20 pontos ou mais, está pronto; de 15 a 19, entra com adaptação; com 14 ou menos, fica fora. A meta é ter um piloto até 31 de maio."
+  ]
+ },
+ {
+  "id": "mudanca",
+  "title": "Gestão da mudança",
+  "sec": 25,
+  "sect": "2.6 Gestão da mudança",
+  "notes": [
+   "Para a mudança pegar, uso as oito etapas de Kotter: de janeiro, com o diagnóstico apresentado às lideranças, até junho, quando tudo fica ancorado no onboarding.",
+   "E o ADKAR para cada público. A primeira condição não atingida é o ponto de bloqueio, e a ação corretiva sai no alinhamento seguinte."
+  ]
+ },
+ {
+  "id": "implantacao",
+  "title": "Plano de implantação",
+  "sec": 45,
+  "sect": "2.7 Plano de implantação",
+  "notes": [
+   "A implantação tem 33 ações em 25 semanas, de dezembro a junho, divididas em duas batalhas: a primeira implanta as bases, a segunda mede e ajusta. Cada ação tem responsável, entregável e o motivo de estar naquele momento.",
+   "Na Batalha 1, a passagem de bastão fecha dezembro, e a segunda semana de janeiro concentra a abertura: capacitação, pulso, onboarding, campos no Monday, repasse do Comercial e oficina da batalha. Fevereiro pilota o método em uma demanda de CIEP e uma de CIT; março mede a primeira aderência, define as metas de resultado e aprova o playbook online.\n(Acompanhe o cursor.)",
+   "Na Batalha 2, entram a rubrica, os treinamentos das reformulações, as ofertas e os pilotos online, com um piloto até 31 de maio. Junho fecha com retrospectiva, pulso, relatório semestral e ajuste de metas e limites. O detalhe semana a semana está no Anexo J."
+  ]
+ },
+ {
+  "id": "perguntas",
+  "title": "Perguntas",
+  "sec": 15,
+  "sect": "",
+  "notes": [
+   "(Avance. O slide volta ao modelo sem graça do começo.)\nCom essas propostas, quero que CIEP e CIT se tornem uma só área e fazer da Inovação um motor de resultados para a maior esquadrilha do Brasil. Obrigado.",
+   "Fico à disposição para as perguntas.\n(O dardo acerta o centro do alvo: desta vez, nada no feeling.)"
+  ]
+ }
+]
