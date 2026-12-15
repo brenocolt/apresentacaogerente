@@ -23,7 +23,7 @@ TELA = {
  'expansao': ['Ferramentas do squad de CS e o gráfico de horas economizadas.', 'Mapa do Brasil acendendo a partir de Natal.', 'Régua da ficha online com as hipóteses de escopo.'],
  'mudanca': ['Escada das oito etapas de Kotter, com um ponto subindo.', 'Grade ADKAR com o ponto de bloqueio em vermelho (ilustrativo).'],
  'implantacao': ['Cronograma completo do Anexo J: 33 ações em 25 semanas, por frente, com períodos e marcos.', 'O cursor percorre a Batalha 1 (dezembro a março) e acende as ações em curso.', 'O cursor percorre a Batalha 2 (abril a junho) e aparece a remissão ao Anexo J.'],
- 'perguntas': ['Volta o slide sem graça: “Perguntas?”.', 'Surge um alvo pequeno e um dardo acerta o centro.'],
+ 'perguntas': ['Volta o slide sem graça: “Obrigado”.'],
 }
 def fmt(s): return f'{s // 60}:{s % 60:02d}'
 

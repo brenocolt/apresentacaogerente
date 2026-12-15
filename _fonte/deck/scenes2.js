@@ -320,21 +320,11 @@ scene({
   }
 });
 
-/* 18. Perguntas: volta ao slide chato */
+/* 18. Obrigado: volta ao slide chato */
 scene({
   id: 'perguntas', enter: 'fade', bg: '#ffffff', hud: null,
   draw(g, S) {
-    T(g, 'Perguntas?', 960, 500, { f: 'arial', s: 96, c: '#000', a: 'center', b: 'middle' });
-    if (S.beat >= 1) {
-      const k = S.k(1), cx = 1500, cy = 500;
-      drawBoard(g, cx, cy, 120, E.back(cl((k - .3) / .5)));
-      const u = (k - 1.0) / .3;
-      if (u > 0) {
-        const dt = k - 1.3, wob = dt > 0 ? Math.sin(dt * 70) * .09 * Math.exp(-dt * 7) : 0;
-        if (u < 1) { const e = u * u; drawDart(g, lerp(2150, cx, e), lerp(1250, cy, e), lerp(3.4, .8, E.out(u)), -.62, C.green); }
-        else { if (dt < .35) { const q = dt / .35; ring(g, cx, cy, 20 + q * 90, rgba(C.yel, 1 - q), 6); } drawDart(g, cx, cy, .8, -.62 + wob, C.green); }
-      }
-    }
+    T(g, 'Obrigado', 960, 500, { f: 'arial', s: 96, c: '#000', a: 'center', b: 'middle' });
     T(g, String(SC.length), 1830, 1030, { f: 'arial', s: 24, c: '#9a9a9a', a: 'right' });
   }
 });
